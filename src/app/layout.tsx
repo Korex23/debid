@@ -1,15 +1,14 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Nunito_Sans } from "next/font/google";
 import "./globals.css";
+import RainbowKitContext from "@/providers/RainbowKitProvider";
+import DebidFooter from "@/components/general/Footer";
+import DebidNavbar from "@/components/general/Navbar";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
+const nunitoSans = Nunito_Sans({
+  variable: "--font-nunito-sans",
   subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
+  weight: ["200", "300", "400", "500", "600", "700", "800", "900", "1000"],
 });
 
 export const metadata: Metadata = {
@@ -24,10 +23,12 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
-      >
-        {children}
+      <body className={`${nunitoSans.className} antialiased bg-black`}>
+        <RainbowKitContext>
+          <DebidNavbar />
+          <div className="max-w-7xl mt-20 md:mt-0 md:p-10 p-3">{children}</div>
+          <DebidFooter />
+        </RainbowKitContext>
       </body>
     </html>
   );

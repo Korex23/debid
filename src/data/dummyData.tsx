@@ -1,0 +1,58 @@
+import { AuctionProps } from "@/components/general/Cards/AuctionCard";
+
+export const dummyAuctions: AuctionProps[] = [
+  {
+    name: "Carbon",
+    price: 14235.08,
+    domain: "io",
+    image: "/assets/bubble.png",
+    timeLeft: "2h 15m",
+    status: "active",
+    listedBy: "chimeradomain",
+  },
+  {
+    name: "SolarFlux",
+    price: 9580.75,
+    domain: "net",
+    image: "/assets/hero.png",
+    timeLeft: "4h 32m",
+    status: "active",
+    listedBy: "fluxenergy",
+  },
+  {
+    name: "MetaGrid",
+    price: 18620.0,
+    domain: "ai",
+    image: "/assets/snowflake.png",
+    timeLeft: "1h 50m",
+    status: "inactive",
+    listedBy: "nexustech",
+  },
+  {
+    name: "NeuroChain",
+    price: 23780.45,
+    domain: "xyz",
+    image: "/assets/info.png",
+    timeLeft: "45m",
+    status: "active",
+    listedBy: "alphaminds",
+  },
+  {
+    name: "AeroBit",
+    price: 12950.22,
+    domain: "io",
+    image: "/assets/bubble.png",
+    timeLeft: "6h 12m",
+    status: "inactive",
+    listedBy: "bitair",
+  },
+  {
+    name: "QuantumNode",
+    price: 17890.99,
+    domain: "dev",
+    image: "/assets/hero.png",
+    timeLeft: "3h 27m",
+    status: "active",
+    listedBy: "devquantum",
+  },
+];
